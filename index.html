@@ -1,670 +1,229 @@
-<!-- /*
-Majko
-*/ -->
 <!doctype html>
-<html lang="en">
-
+<html lang="sk">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="author" content="Untree.co">
-  <link rel="shortcut icon" href="favicon.png">
-
-  <meta name="description" content="" />
-  <meta name="keywords" content="" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=PT+Mono&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/owl.carousel.min.css">
-  <link rel="stylesheet" href="css/owl.theme.default.min.css">
-  <link rel="stylesheet" href="css/jquery.fancybox.min.css">
-  <link rel="stylesheet" href="fonts/icomoon/style.css">
-  <link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
-  <link rel="stylesheet" href="css/aos.css">
-  <link rel="stylesheet" href="css/style.css">
-
-  <title>TechFusion Consulting </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechFusion Consulting – SAP CRM a SAP IS-U konzultácie</title>
+  <meta name="description" content="Prepájame SAP CRM a SAP IS-U, aby zákaznícky servis aj fakturácia pracovali s rovnakými údajmi. SAP konzultácie, systémová integrácia a vývoj v ABAP pre energetiku a utility.">
+  <link rel="canonical" href="https://techfusionconsulting.github.io/TechFusionConsulting/">
+  <link rel="alternate" hreflang="sk" href="https://techfusionconsulting.github.io/TechFusionConsulting/">
+  <link rel="alternate" hreflang="en" href="https://techfusionconsulting.github.io/TechFusionConsulting/en/">
+  <link rel="alternate" hreflang="x-default" href="https://techfusionconsulting.github.io/TechFusionConsulting/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TechFusion Consulting">
+  <meta property="og:title" content="TechFusion Consulting – SAP CRM a SAP IS-U konzultácie">
+  <meta property="og:description" content="Prepájame SAP CRM a SAP IS-U, aby zákaznícky servis aj fakturácia pracovali s rovnakými údajmi.">
+  <meta property="og:url" content="https://techfusionconsulting.github.io/TechFusionConsulting/">
+  <meta property="og:image" content="https://techfusionconsulting.github.io/TechFusionConsulting/assets/img/logo.png">
+  <meta property="og:locale" content="sk_SK">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta name="theme-color" content="#2f405f">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "TechFusion Consulting s. r. o.",
+    "url": "https://techfusionconsulting.github.io/TechFusionConsulting/",
+    "logo": "https://techfusionconsulting.github.io/TechFusionConsulting/assets/img/logo.png",
+    "email": "krajcovic.marian@gmail.com",
+    "telephone": "+421903689234",
+    "vatID": "SK2122263583",
+    "taxID": "2122263583",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Pivonková 1990/29",
+      "postalCode": "900 41",
+      "addressLocality": "Rovinka",
+      "addressCountry": "SK"
+    }
+  }
+  </script>
 </head>
+<body>
+  <a class="skip-link" href="#obsah">Preskočiť na obsah</a>
 
-<body data-spy="scroll" data-target=".site-navbar-target" data-offset="100">
-
-    <div class="lines-wrap">
-        <div class="lines-inner">
-            <div class="lines"></div>
-        </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <img src="assets/img/logo.png" alt="" width="44" height="44">
+        <span>TechFusion <span class="brand-line">Consulting</span></span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Hlavná navigácia">
+        <ul class="nav-links">
+          <li><a href="#sluzby">Služby</a></li>
+          <li><a href="#postup">Ako pracujeme</a></li>
+          <li><a href="#o-nas">O nás</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+      <div class="lang" role="group" aria-label="Jazyk">
+        <span aria-current="page">SK</span>
+        <a href="en/" hreflang="en" lang="en" aria-label="English">EN</a>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Otvoriť menu" data-label-open="Otvoriť menu" data-label-close="Zavrieť menu">
+        <svg class="icon-open" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
     </div>
-    <!-- END lines -->
+  </header>
 
-    <div class="site-mobile-menu site-navbar-target">
-        <div class="site-mobile-menu-header">
-            <div class="site-mobile-menu-close">
-                <span class="icofont-close js-menu-toggle"></span>
-            </div>
+  <main id="obsah">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="kicker">SAP konzultácie pre energetiku a utility</p>
+          <h1>Prepájame <span class="nowrap">SAP CRM</span> a <span class="nowrap">SAP IS-U</span>, aby zákaznícky servis aj fakturácia pracovali s rovnakými údajmi.</h1>
+          <p class="lead">Pre SAP tímy energetických spoločností a implementačných partnerov: pochopíme biznis problém, vystopujeme ho naprieč systémami a pripravíme opravu v ABAP.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="mailto:krajcovic.marian@gmail.com">Napíšte nám</a>
+            <a class="btn btn-secondary" href="tel:+421903689234">+421 903 689 234</a>
+          </div>
         </div>
-        <div class="site-mobile-menu-body"></div>
+
+        <figure class="systems">
+          <div class="system">
+            <span class="node" aria-hidden="true"></span>
+            <div>
+              <div class="system-label">SAP CRM</div>
+              <div class="system-name">Zákaznícky servis</div>
+            </div>
+          </div>
+          <div class="shared">
+            <div class="shared-line" aria-hidden="true"><span class="shared-dot"></span></div>
+            <div class="shared-body">
+              <div class="shared-title">Rovnaké údaje</div>
+              <ul class="chips">
+                <li>Obchodný partner</li>
+                <li>Zmluva</li>
+                <li>Odberné miesto</li>
+              </ul>
+            </div>
+          </div>
+          <div class="system">
+            <span class="node" aria-hidden="true"></span>
+            <div>
+              <div class="system-label">SAP IS-U</div>
+              <div class="system-name">Fakturácia</div>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-rule" id="sluzby" aria-labelledby="sluzby-nadpis">
+      <div class="container">
+        <p class="kicker">Služby</p>
+        <h2 id="sluzby-nadpis">Čo robíme</h2>
+        <div class="services">
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h6"/></svg>
+            </div>
+            <h3>Konzultácie <span class="nowrap">SAP CRM</span> a <span class="nowrap">SAP IS-U</span></h3>
+            <ul>
+              <li>Zákaznícke a zmluvné procesy</li>
+              <li>Analýza požiadaviek</li>
+              <li>Funkčné špecifikácie, podľa ktorých môžu vývojári priamo implementovať</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-3-3"/><path d="M20 16H6l3 3"/></svg>
+            </div>
+            <h3>Systémová integrácia a vývoj v ABAP</h3>
+            <ul>
+              <li>Prepájanie aplikácií</li>
+              <li>Diagnostika neúspešných prenosov dát</li>
+              <li>Podpora rozhraní v produkčnej prevádzke</li>
+            </ul>
+          </article>
+          <article class="card card-minor">
+            <div class="icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="1"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>
+            </div>
+            <div>
+              <div class="tag">Mimo SAP</div>
+              <h3>Automatizácia na mieru a prototypy</h3>
+              <p>Systémy na Raspberry Pi a ESP32, ktoré prepájajú senzory, riadiace jednotky a softvér.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pale" id="postup" aria-labelledby="postup-nadpis">
+      <div class="container">
+        <p class="kicker">Ako pracujeme</p>
+        <h2 id="postup-nadpis">Od biznis problému po opravu v ABAP</h2>
+        <ol class="steps">
+          <li class="step">
+            <div class="step-num" aria-hidden="true">01</div>
+            <h3>Biznis problém</h3>
+            <p>Pochopíme, čo sa v procese pokazilo a koho sa to týka.</p>
+          </li>
+          <li class="step">
+            <div class="step-num" aria-hidden="true">02</div>
+            <h3>Cesta cez systémy</h3>
+            <p>Vystopujeme údaje naprieč <span class="nowrap">SAP CRM</span>, <span class="nowrap">SAP IS-U</span> a rozhraniami.</p>
+          </li>
+          <li class="step">
+            <div class="step-num" aria-hidden="true">03</div>
+            <h3>Oprava v ABAP</h3>
+            <p>Navrhneme riešenie a implementujeme ho.</p>
+          </li>
+        </ol>
+        <div class="example">
+          <div class="tag">Príklad</div>
+          <p>Zmena produktu zadaná v <span class="nowrap">SAP CRM</span> sa neprenesie do zmluvy v <span class="nowrap">SAP IS-U</span> a ďalšia faktúra sa vystaví podľa starej sadzby. Nájdeme, kde sa prenos zastavil, a príčinu opravíme v ABAP.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="o-nas">
+      <div class="container about-inner">
+        <h2 class="kicker">O nás</h2>
+        <p>Ing. Marian Krajčovič, SAP konzultant</p>
+      </div>
+    </section>
+
+    <section class="contact" id="kontakt" aria-labelledby="kontakt-nadpis">
+      <div class="container contact-inner">
+        <div class="contact-intro">
+          <h2 id="kontakt-nadpis">Kontakt</h2>
+          <p>Napíšte alebo zavolajte.</p>
+        </div>
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:krajcovic.marian@gmail.com">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <span><span class="contact-label">E-mail</span><span class="contact-value">krajcovic.marian@gmail.com</span></span>
+          </a>
+          <a class="contact-link" href="tel:+421903689234">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+            <span><span class="contact-label">Telefón</span><span class="contact-value">+421 903 689 234</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <address>
+        <div class="company">TechFusion Consulting s. r. o.</div>
+        <div>Pivonková 1990/29, 900 41 Rovinka, Slovensko</div>
+        <div>IČO 56253001 · DIČ 2122263583 · IČ DPH SK2122263583</div>
+        <div>Obchodný register Mestského súdu Bratislava III, oddiel Sro, vložka č. 178777/B</div>
+      </address>
+      <p class="footer-copy">© 2026 TechFusion Consulting s. r. o.</p>
     </div>
+  </footer>
 
-    <nav class="site-nav dark mb-5 site-navbar-target">
-        <div class="container">
-            <div class="site-navigation">
-                <a href="index.html" class="logo m-0">TechFusion Consulting<span class="text-primary">.</span></a>
-
-                <ul class="js-clone-nav d-none d-lg-inline-none site-menu float-right site-nav-wrap">
-                    <li><a href="#home-section" class="nav-link active">Home</a></li>
-                    <li><a href="#portfolio-section" class="nav-link">Welcome!</a></li>
-                    <li class="has-children">
-                        <a href="#about-section" class="nav-link">About</a>
-                        <ul class="dropdown">
-                            <li><a href="elements.html" class="nav-link">Elements</a></li>
-                            <li class="has-children">
-                                <a href="#">Menu Two</a>
-                                <ul class="dropdown">
-                                    <li><a href="#" class="nav-link">Sub Menu One</a></li>
-                                    <li><a href="#" class="nav-link">Sub Menu Two</a></li>
-                                    <li><a href="#" class="nav-link">Sub Menu Three</a></li>
-                                </ul>
-                            </li>
-                            <li><a href="#" class="nav-link">Menu Three</a></li>
-                        </ul>
-                    </li>
-                    <li><a href="#services-section" class="nav-link">Services</a></li>
-
-                    <li><a href="#contact-section" class="nav-link">Contact us</a></li>
-                </ul>
-
-                <a href="#" class="burger ml-auto float-right site-menu-toggle js-menu-toggle d-inline-block d-lg-inline-block" data-toggle="collapse" data-target="#main-navbar">
-                    <span></span>
-                </a>
-
-            </div>
-        </div>
-    </nav>
-
-
-
-    <div class="untree_co-section pb-0" id="home-section">
-        <div class="container">
-            <div class="row justify-content-center text-center">
-                <div class="col-md-7">
-                    <h1 class="heading gsap-reveal-hero mb-3"><strong>TechFusion Consulting<span class="text-primary">.</span> </strong></h1>
-                    <h2 class="subheading gsap-reveal-hero mb-4">
-                        <strong>TechFusion Consulting s.r.o.</strong>
-                    </h2>
-                </div>
-            </div>
-
-        </div>
-    </div>
-
-
-    <div class="untree_co-section untree_co-section-4 pb-0" id="portfolio-section">
-        <div class="container">
-
-
-            <div class="relative"><div class="loader-portfolio-wrap"><div class="loader-portfolio"></div></div> </div>
-            <div id="portfolio-single-holder"></div>
-
-            <div class="portfolio-wrapper">
-
-                <div id="posts" class="row">
-
-                    <div class="item web branding col-sm-6 col-md-6 col-lg-4 isotope-mb-2">
-                        <a href="portfolio-single-1.html" class="portfolio-item ajax-load-page isotope-item gsap-reveal-img" data-id="1">
-                            <div class="overlay">
-                                <span class="wrap-icon icon-link2"></span>
-                                <div class="portfolio-item-content">
-                                    <h3>TBD</h3>
-                                    <p>tbd</p>
-                                </div>
-                            </div>
-                            <img src="images/img_1.jpg" class="lazyload  img-fluid" alt="Images" />
-                        </a>
-                    </div>
-
-                    <div class="item web branding col-sm-6 col-md-6 col-lg-4 isotope-mb-2">
-                        <a href="portfolio-single-2.html" class="portfolio-item ajax-load-page isotope-item gsap-reveal-img" data-id="2">
-                            <div class="overlay">
-                                <span class="wrap-icon icon-link2"></span>
-                                <div class="portfolio-item-content">
-                                    <h3>TBD</h3>
-                                    <p>tbd</p>
-                                </div>
-                            </div>
-                            <img src="images/img_2.jpg" class="lazyload  img-fluid" alt="Images" />
-                        </a>
-                    </div>
-
-                    <div class="item web branding col-sm-6 col-md-6 col-lg-4 isotope-mb-2">
-                        <a href="portfolio-single-3.html" class="portfolio-item ajax-load-page isotope-item gsap-reveal-img" data-id="3">
-                            <div class="overlay">
-                                <span class="wrap-icon icon-link2"></span>
-                                <div class="portfolio-item-content">
-                                    <h3>TBD</h3>
-                                    <p>tbd</p>
-                                </div>
-                            </div>
-                            <img src="images/img_3.jpg" class="lazyload  img-fluid" alt="Images" />
-                        </a>
-                    </div>
-
-                    <div class="item web branding col-sm-6 col-md-6 col-lg-4 isotope-mb-2">
-                        <a href="portfolio-single-3.html" class="portfolio-item ajax-load-page isotope-item gsap-reveal-img" data-id="3">
-                            <div class="overlay">
-                                <span class="wrap-icon icon-link2"></span>
-                                <div class="portfolio-item-content">
-                                    <h3>TBD</h3>
-                                    <p>tbd</p>
-                                </div>
-                            </div>
-                            <img src="images/img_4.jpg" class="lazyload  img-fluid" alt="Images" />
-                        </a>
-                    </div>
-
-                    <div class="item web branding col-sm-6 col-md-6 col-lg-4 isotope-mb-2">
-                        <a href="portfolio-single-3.html" class="portfolio-item ajax-load-page isotope-item gsap-reveal-img" data-id="3">
-                            <div class="overlay">
-                                <span class="wrap-icon icon-link2"></span>
-                                <div class="portfolio-item-content">
-                                    <h3>TBD</h3>
-                                    <p>tbd</p>
-                                </div>
-                            </div>
-                            <img src="images/img_5.jpg" class="lazyload  img-fluid" alt="Images" />
-                        </a>
-                    </div>
-
-
-                    <div class="item web branding col-sm-6 col-md-6 col-lg-4 isotope-mb-2">
-                        <a href="portfolio-single-1.html" class="portfolio-item ajax-load-page isotope-item gsap-reveal-img" data-id="1">
-                            <div class="overlay">
-                                <span class="wrap-icon icon-link2"></span>
-                                <div class="portfolio-item-content">
-                                    <h3>TBD</h3>
-                                    <p>tbd</p>
-                                </div>
-                            </div>
-                            <img src="images/img_6.jpg" class="lazyload  img-fluid" alt="Images" />
-                        </a>
-                    </div>
-
-                    <div class="item web branding col-sm-6 col-md-6 col-lg-4 isotope-mb-2">
-                        <a href="portfolio-single-2.html" class="portfolio-item ajax-load-page isotope-item gsap-reveal-img" data-id="2">
-                            <div class="overlay">
-                                <span class="wrap-icon icon-link2"></span>
-                                <div class="portfolio-item-content">
-                                    <h3>TBD</h3>
-                                    <p>tbd</p>
-                                </div>
-                            </div>
-                            <img src="images/img_7.jpg" class="lazyload  img-fluid" alt="Images" />
-                        </a>
-                    </div>
-
-                    <div class="item web branding col-sm-6 col-md-6 col-lg-4 isotope-mb-2">
-                        <a href="portfolio-single-3.html" class="portfolio-item ajax-load-page isotope-item gsap-reveal-img" data-id="3">
-                            <div class="overlay">
-                                <span class="wrap-icon icon-link2"></span>
-                                <div class="portfolio-item-content">
-                                    <h3>TBD</h3>
-                                    <p>tbd</p>
-                                </div>
-                            </div>
-                            <img src="images/img_8.jpg" class="lazyload  img-fluid" alt="Images" />
-                        </a>
-                    </div>
-
-                    <div class="item web branding col-sm-6 col-md-6 col-lg-4 isotope-mb-2">
-                        <a href="portfolio-single-3.html" class="portfolio-item ajax-load-page isotope-item gsap-reveal-img" data-id="3">
-                            <div class="overlay">
-                                <span class="wrap-icon icon-link2"></span>
-                                <div class="portfolio-item-content">
-                                    <h3>TBD</h3>
-                                    <p>tbd</p>
-                                </div>
-                            </div>
-                            <img src="images/img_9.jpg" class="lazyload  img-fluid" alt="Images" />
-                        </a>
-                    </div>
-
-                    <div class="item web branding col-sm-6 col-md-6 col-lg-4 isotope-mb-2">
-                        <a href="portfolio-single-3.html" class="portfolio-item ajax-load-page isotope-item gsap-reveal-img" data-id="3">
-                            <div class="overlay">
-                                <span class="wrap-icon icon-link2"></span>
-                                <div class="portfolio-item-content">
-                                    <h3>TBD</h3>
-                                    <p>tbd</p>
-                                </div>
-                            </div>
-                            <img src="images/img_10.jpg" class="lazyload  img-fluid" alt="Images" />
-                        </a>
-                    </div>
-
-                    <div class="item web branding col-sm-6 col-md-6 col-lg-4 isotope-mb-2">
-                        <a href="portfolio-single-3.html" class="portfolio-item ajax-load-page isotope-item gsap-reveal-img" data-id="3">
-                            <div class="overlay">
-                                <span class="wrap-icon icon-link2"></span>
-                                <div class="portfolio-item-content">
-                                    <h3>TBD</h3>
-                                    <p>tbd</p>
-                                </div>
-                            </div>
-                            <img src="images/img_11.jpg" class="lazyload  img-fluid" alt="Images" />
-                        </a>
-                    </div>
-
-                    <div class="item web branding col-sm-6 col-md-6 col-lg-4 isotope-mb-2">
-                        <a href="portfolio-single-3.html" class="portfolio-item ajax-load-page isotope-item gsap-reveal-img" data-id="3">
-                            <div class="overlay">
-                                <span class="wrap-icon icon-link2"></span>
-                                <div class="portfolio-item-content">
-                                    <h3>TBD</h3>
-                                    <p>tbd</p>
-                                </div>
-                            </div>
-                            <img src="images/img_12.jpg" class="lazyload  img-fluid" alt="Images" />
-                        </a>
-                    </div>
-
-                    <div class="item web branding col-sm-6 col-md-6 col-lg-4 isotope-mb-2">
-                        <a href="portfolio-single-3.html" class="portfolio-item ajax-load-page isotope-item gsap-reveal-img" data-id="3">
-                            <div class="overlay">
-                                <span class="wrap-icon icon-link2"></span>
-                                <div class="portfolio-item-content">
-                                    <h3>TBD</h3>
-                                    <p>tbd</p>
-                                </div>
-                            </div>
-                            <img src="images/img_2.jpg" class="lazyload  img-fluid" alt="Images" />
-                        </a>
-                    </div>
-
-
-                </div>
-            </div>
-
-
-            <!-- </div>
-            </div> -->
-        </div>
-    </div>
-
-
-    <div class="untree_co-section pb-0" id="about-section">
-        <div class="container">
-            <div class="row justify-content-center mb-3">
-                <div class="col-lg-7 mx-auto text-center author-wrap">
-                    <img src="images/person_1.jpg" alt="Image" class="img-fluid rounded-circle mb-3">
-                    <h3 class="text-black h5 font-weight-bold mb-2 gsap-reveal-hero">Marian</h3>
-                    <p class="gsap-reveal-hero">CEO</p>
-                </div>
-            </div>
-
-            <div class="row justify-content-center">
-                <div class="col-lg-7">
-
-
-                    <p class="gsap-reveal-hero">tbd</p>
-
-                    <p class="gsap-reveal-hero">tbd</p>
-
-                </div>
-            </div>
-        </div>
-    </div>
-
-
-    <div class="untree_co-section pb-0" id="services-section">
-        <div class="container">
-            <div class="row mb-4">
-                <div class="col-lg-7 text-center mx-auto">
-                    <h2 class="section-heading gsap-reveal-hero mb-0"><strong>Services</strong></h2>
-                    <p class="gsap-reveal-hero"></p>
-                    <div class="wave gsap-reveal-hero">
-                        <svg>
-                            <path d="M10,10 L50,100 L90,50" stroke="#0389ff"></path>
-                        </svg>
-                    </div>
-                </div>
-            </div>
-
-            <div class="row">
-
-                <div class="col-6 col-sm-6 col-md-6 col-lg-4 mb-4">
-                    <div class="service text-center">
-                        <div class="gsap-reveal-hero mb-3">
-                            <span class="icon-service"><img src="images/svg/service-icon-7.svg" alt="Image" class="img-fluid"></span>
-                        </div>
-                        <h3 class="gsap-reveal-hero">Marketing</h3>
-                        <p class="gsap-reveal-hero">tbd.</p>
-                    </div>
-                </div>
-                <div class="col-6 col-sm-6 col-md-6 col-lg-4 mb-4">
-                    <div class="service text-center">
-                        <div class="gsap-reveal-hero mb-3">
-                            <span class="icon-service"><img src="images/svg/service-icon-6.svg" alt="Image" class="img-fluid"></span>
-                        </div>
-                        <h3 class="gsap-reveal-hero">Photography and Painting</h3>
-                        <p class="gsap-reveal-hero">tbd</p>
-                    </div>
-                </div>
-
-                <div class="col-6 col-sm-6 col-md-6 col-lg-4 mb-4">
-                    <div class="service text-center">
-                        <div class="gsap-reveal-hero mb-3">
-                            <span class="icon-service"><img src="images/svg/service-icon-1.svg" alt="Image" class="img-fluid"></span>
-                        </div>
-                        <h3 class="gsap-reveal-hero">Web Design</h3>
-                        <p class="gsap-reveal-hero">tbd.</p>
-                    </div>
-                </div>
-
-
-                <div class="col-6 col-sm-6 col-md-6 col-lg-4 mb-4">
-                    <div class="service text-center">
-                        <div class="gsap-reveal-hero mb-3">
-                            <span class="icon-service"><img src="images/svg/service-icon-8.svg" alt="Image" class="img-fluid"></span>
-                        </div>
-                        <h3 class="gsap-reveal-hero">App Development</h3>
-                        <p class="gsap-reveal-hero">tbd</p>
-                    </div>
-                </div>
-
-                <div class="col-6 col-sm-6 col-md-6 col-lg-4 mb-4">
-                    <div class="service text-center">
-                        <div class="gsap-reveal-hero mb-3">
-                            <span class="icon-service"><img src="images/svg/service-icon-4.svg" alt="Image" class="img-fluid"></span>
-                        </div>
-                        <h3 class="gsap-reveal-hero">Business Consulting</h3>
-                        <p class="gsap-reveal-hero">tbd</p>
-                    </div>
-                </div>
-
-                <div class="col-6 col-sm-6 col-md-6 col-lg-4 mb-4">
-                    <div class="service text-center">
-                        <div class="gsap-reveal-hero mb-3">
-                            <span class="icon-service"><img src="images/svg/service-icon-5.svg" alt="Image" class="img-fluid"></span>
-                        </div>
-                        <h3 class="gsap-reveal-hero">Business Developement</h3>
-                        <p class="gsap-reveal-hero">tbd</p>
-                    </div>
-                </div>
-
-                <div class="col-6 col-sm-6 col-md-6 col-lg-4 mb-4">
-                    <div class="service text-center">
-                        <div class="gsap-reveal-hero mb-3">
-                            <span class="icon-service"><img src="images/svg/service-icon-5.svg" alt="Image" class="img-fluid"></span>
-                        </div>
-                        <h3 class="gsap-reveal-hero">Special rPI/Arduino Tailored Systems</h3>
-                        <p class="gsap-reveal-hero">tbd</p>
-                    </div>
-                </div>
-
-                <div class="col-6 col-sm-6 col-md-6 col-lg-4 mb-4">
-                    <div class="service text-center">
-                        <div class="gsap-reveal-hero mb-3">
-                            <span class="icon-service"><img src="images/svg/service-icon-4.svg" alt="Image" class="img-fluid"></span>
-                        </div>
-                        <h3 class="gsap-reveal-hero">Financial Consulting</h3>
-                        <p class="gsap-reveal-hero">tbd</p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </div>
-
-
-    <div class="untree_co-section pb-0">
-        <div class="container">
-            <div class="row mb-4">
-                <div class="col-lg-7 text-center mx-auto">
-                    <h2 class="section-heading gsap-reveal-hero mb-0"><strong>Our Skillset</strong></h2>
-                    <p class="gsap-reveal-hero">tbd</p>
-                    <div class="wave gsap-reveal-hero">
-                        <svg>
-                            <path d="M10,10 L50,100 L90,50" stroke="#0389ff"></path>
-                        </svg>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-6 col-sm-6 col-md-6 col-lg-3 text-center" data-aos="fade-up" data-aos-delay="0">
-                    <div class="progressbar" data-animate="false">
-                        <div class="circle" data-percent="99">
-                            <div class="number"></div>
-                            <p class="caption">Fusing</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-6 col-sm-6 col-md-6 col-lg-3 text-center" data-aos="fade-up" data-aos-delay="200">
-                    <div class="progressbar" data-animate="false">
-                        <div class="circle" data-percent="99">
-                            <div class="number"></div>
-                            <p class="caption">Ideas</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-6 col-sm-6 col-md-6 col-lg-3 text-center" data-aos="fade-up" data-aos-delay="200">
-                    <div class="progressbar" data-animate="false">
-                        <div class="circle" data-percent="99">
-                            <div class="number"></div>
-                            <p class="caption">and</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-6 col-sm-6 col-md-6 col-lg-3 text-center" data-aos="fade-up" data-aos-delay="300">
-                    <div class="progressbar" data-animate="false">
-                        <div class="circle" data-percent="99">
-                            <div class="number"></div>
-                            <p class="caption">Programming</p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-    </div>
-
-
-
-    <!--<div class="untree_co-section">
-        <div class="container">
-            <div class="row mb-5">
-                <div class="col-lg-7 text-center mx-auto">
-                    <h2 class="section-heading gsap-reveal-hero mb-0"><strong>Blog Posts</strong></h2>
-                    <p class="gsap-reveal-hero">News &amp; Updates</p>
-
-                    <div class="wave gsap-reveal-hero">
-                        <svg>
-                            <path d="M10,10 L50,100 L90,50" stroke="#0389ff" stroke-width="2"></path>
-                        </svg>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-6 col-sm-6 col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
-                    <div class="post-entry">
-                        <a href="#" class="thumb"><img src="images/gal_1.jpg" alt="image" class="img-fluid"></a>
-                        <h3><a href="#">TBD</a></h3>
-                        <div class="post-meta">
-                            Aug 4, 2020 by <a href="#">Admin</a> in <a href="#">Web Design</a>
-                        </div>
-                    </div>
-                </div>
-
-
-
-            </div>
-        </div>
-    </div>-->
-
-
-    <!--<div class="untree_co-section" id="contact-section">
-        <div class="container">
-            <div class="row mb-5">
-                <div class="col-lg-7 text-center mx-auto">
-                    <h2 class="section-heading gsap-reveal-hero mb-0"><strong>Contact</strong></h2>
-                    <p class="gsap-reveal-hero">Available for work. Get in touch</p>
-
-                    <div class="wave gsap-reveal-hero">
-                        <svg>
-                            <path d="M10,10 L50,100 L90,50" stroke="#0389ff"></path>
-                        </svg>
-                    </div>
-                </div>
-            </div>
-
-            <div class="row">
-                <div class="col-lg-6">
-                    <form action="#">
-                        <div class="row">
-                            <div class="col-lg-6 form-group">
-                                <input type="text" class="form-control" placeholder="Firstname">
-                            </div>
-                            <div class="col-lg-6 form-group">
-                                <input type="text" class="form-control" placeholder="Lastname">
-                            </div>
-                        </div>
-                        <div class="row">
-                            <div class="col-lg-12 form-group">
-                                <input type="email" class="form-control" placeholder="Email address">
-                            </div>
-                        </div>
-                        <div class="row">
-                            <div class="col-lg-12 form-group">
-                                <textarea name="" id="" cols="30" rows="7" class="form-control" placeholder="Write your message..."></textarea>
-                            </div>
-                        </div>
-                        <div class="row">
-                            <div class="col-12 form-group">
-                                <input type="submit" class="btn btn-black" value="Send Message">
-                            </div>
-                        </div>
-                    </form>
-                </div>
-                <div class="col-lg-6">
-                    <div id="map">
-                        <iframe src="https://www.google.com/maps" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>-->
-
-    <div class="site-footer">
-        <div class="container">
-
-            <div class="row">
-                <div class="col-lg-3">
-                    <div class="widget">
-                        <h3>Home</h3>
-                        <ul class="list-unstyled float-left links">
-                            <li><a href="#">About us</a></li>
-
-                        </ul>
-                    </div> <!-- /.widget -->
-                </div> <!-- /.col-lg-3 -->
-
-                <div class="col-lg-3">
-                    <div class="widget">
-                        <h3>Projects</h3>
-                        <ul class="list-unstyled float-left links">
-                            <li><a href="#">FooFighter (Secret)</a></li>
-
-                        </ul>
-                    </div> <!-- /.widget -->
-                </div> <!-- /.col-lg-3 -->
-
-                <div class="col-lg-3">
-                    <div class="widget">
-                        <h3>Services</h3>
-                        <ul class="list-unstyled float-left links">
-                            <li><a href="#">Free</a></li>
-                        </ul>
-                    </div> <!-- /.widget -->
-                </div> <!-- /.col-lg-3 -->
-
-
-                <div class="col-lg-3">
-                    <div class="widget">
-                        <h3>Contact</h3>
-                        <address>Pivonkova 29 Rovinka 900 41</address>
-                        <ul class="list-unstyled links mb-4">
-                            <li><a href="tel:+421903689234"></a></li>
-                            <li><a href="tel:+421903689234"></a></li>
-                            <li><a href="mailto:krajcovic.marian@gmail.com">krajcovic.marian@gmail.com</a></li>
-                        </ul>
-
-                        <h3>Connect</h3>
-                        <ul class="list-unstyled social">
-                            <!--<li><a href="#"><span class="icon-instagram"></span></a></li>
-                            <li><a href="#"><span class="icon-twitter"></span></a></li>
-                            <li><a href="#"><span class="icon-facebook"></span></a></li>-->
-                            <li><a href="#"><span class="icon-linkedin"></span></a></li>
-                            <!--<li><a href="#"><span class="icon-pinterest"></span></a></li>
-                            <li><a href="#"><span class="icon-dribbble"></span></a></li-->
-                        </ul>
-
-                    </div> <!-- /.widget -->
-                </div> <!-- /.col-lg-3 -->
-
-            </div> <!-- /.row -->
-
-
-
-
-
-            <div class="row mt-5">
-                <div class="col-12 text-center">
-                    <!--
-                      **==========
-                      NOTE:
-                      Please don't remove this copyright link unless you buy the license here https://untree.co/license/
-
-                      **==========
-                    -->
-                    <p class="mb-0">
-                        Copyright &copy;
-                        <script>document.write(new Date().getFullYear());</script>. </a>
-                    </p>
-                </div>
-            </div>
-        </div> <!-- /.container -->
-    </div> <!-- /.site-footer -->
-
-    <div id="overlayer"></div>
-    <div class="loader">
-        <div class="spinner-border" role="status">
-            <span class="sr-only">Loading...</span>
-        </div>
-    </div>
-
-    <script src="js/jquery-3.4.1.min.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/jquery.animateNumber.min.js"></script>
-    <script src="js/jquery.waypoints.min.js"></script>
-    <script src="js/jquery.fancybox.min.js"></script>
-    <script src="js/aos.js"></script>
-    <script src="js/wave-animate.js"></script>
-    <script src="js/circle-progress.js"></script>
-    <script src="js/imagesloaded.pkgd.js"></script>
-    <script src="js/isotope.pkgd.min.js"></script>
-    <script src="js/jquery.easing.1.3.js"></script>
-    <script src="js/TweenMax.min.js"></script>
-    <script src="js/ScrollMagic.min.js"></script>
-    <script src="js/scrollmagic.animation.gsap.min.js"></script>
-
-
-    <script src="js/custom.js"></script>
-
+  <script src="assets/js/menu.js" defer></script>
 </body>
-
-  </html>
+</html>
